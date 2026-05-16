@@ -1,0 +1,14 @@
+group,name,sku,length_cm,width_cm,height_cm,weight_kg,qty,stackable,rotation
+Madrid,Microwave WH352,WH352,55,66,45,18,30,yes,yaw_only
+Madrid,Fridge Alhambra R3,R3-ALH,55,55,180,120,12,no,yaw_only
+Madrid,Blender WY16,WY16,54,32,35,6,25,yes,all_sides
+Paris,Cooker WD102,WD102,65,65,86,28,20,yes,yaw_only
+Paris,Dishwasher 45-LOC,45-LOC,50,65,86,35,15,yes,yaw_only
+Paris,Set of pods FX78,FX78,30,24,35,5,50,yes,all_sides
+Berlin,OLED TV 55",TV55-OL,128,14,78,22,8,no,none
+Berlin,A3 laser printer,PRN-A3,64,52,32,24,12,yes,yaw_only
+Berlin,27 inch monitor,MON27,62,22,48,6,18,no,none
+Rotterdam,Steel coil S,COIL-S,80,80,60,320,3,no,none
+Rotterdam,Brake pads box,BRK-PAD,30,22,12,4,200,yes,all_sides
+Amsterdam,Pipe 3m,PIPE-3M,300,12,12,18,20,yes,yaw_only
+Amsterdam,Euro pallet (filled),EUR-PAL,120,80,145,240,8,yes,none
